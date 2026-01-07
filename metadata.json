@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Clinhelp - Clinical Decision Support System",
+  "description": "A comprehensive CDSS platform for clinicians to manage patient data, receive AI-driven insights, and visualize clinical trends.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
